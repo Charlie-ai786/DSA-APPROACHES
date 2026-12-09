@@ -148,6 +148,7 @@ Instead of just storing solutions, I focus on:
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0142-linked-list-cycle-ii) |
@@ -213,6 +214,7 @@ Instead of just storing solutions, I focus on:
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
 | [0136-single-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0136-single-number) |
 | [0238-product-of-array-except-self](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0238-product-of-array-except-self) |
 | [0877-stone-game](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0877-stone-game) |
@@ -225,6 +227,7 @@ Instead of just storing solutions, I focus on:
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
 | [0509-fibonacci-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1140-stone-game-ii) |
@@ -260,6 +263,7 @@ Instead of just storing solutions, I focus on:
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0234-palindrome-linked-list) |
 ## Backtracking
 |  |
@@ -295,4 +299,8 @@ Instead of just storing solutions, I focus on:
 |  |
 | ------- |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/2089-find-target-indices-after-sorting-array) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
