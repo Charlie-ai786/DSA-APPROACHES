@@ -220,6 +220,7 @@ Instead of just storing solutions, I focus on:
 | [0136-single-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0136-single-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0238-product-of-array-except-self) |
+| [0739-daily-temperatures](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0739-daily-temperatures) |
 | [0877-stone-game](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1406-stone-game-iii) |
@@ -268,6 +269,7 @@ Instead of just storing solutions, I focus on:
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0234-palindrome-linked-list) |
+| [0739-daily-temperatures](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0739-daily-temperatures) |
 ## Backtracking
 |  |
 | ------- |
@@ -310,4 +312,5 @@ Instead of just storing solutions, I focus on:
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
+| [0739-daily-temperatures](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
