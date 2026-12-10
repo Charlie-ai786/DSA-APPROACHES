@@ -160,6 +160,7 @@ Instead of just storing solutions, I focus on:
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0067-add-binary) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -267,6 +268,7 @@ Instead of just storing solutions, I focus on:
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0234-palindrome-linked-list) |
 | [0739-daily-temperatures](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0739-daily-temperatures) |
@@ -313,4 +315,8 @@ Instead of just storing solutions, I focus on:
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0739-daily-temperatures) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
