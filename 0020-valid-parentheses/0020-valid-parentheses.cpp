@@ -8,10 +8,10 @@ public:
                 st.push(ch);
             }else{
                 if(st.empty()) return false;
-
-                if((ch==')' && st.top()=='(') || 
-                   (ch=='}' && st.top()=='{') || 
-                   (ch==']' && st.top()=='[') ){
+                char tp=st.top();
+                if((ch==')' && tp=='(') || 
+                   (ch=='}' && tp=='{') || 
+                   (ch==']' && tp=='[') ){
                     st.pop();
                 }
                 else{
