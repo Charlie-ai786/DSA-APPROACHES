@@ -127,6 +127,7 @@ Instead of just storing solutions, I focus on:
 | [0141-linked-list-cycle](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0160-intersection-of-two-linked-lists) |
+| [0560-subarray-sum-equals-k](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0560-subarray-sum-equals-k) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -221,6 +222,7 @@ Instead of just storing solutions, I focus on:
 | [0136-single-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0136-single-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0739-daily-temperatures) |
 | [0877-stone-game](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0877-stone-game) |
@@ -289,6 +291,7 @@ Instead of just storing solutions, I focus on:
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0713-subarray-product-less-than-k) |
 | [1140-stone-game-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1140-stone-game-ii) |
 ## Sliding Window
