@@ -222,6 +222,7 @@ Instead of just storing solutions, I focus on:
 | [0136-single-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0136-single-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0238-product-of-array-except-self) |
+| [0239-sliding-window-maximum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0239-sliding-window-maximum) |
 | [0560-subarray-sum-equals-k](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0739-daily-temperatures) |
@@ -299,6 +300,7 @@ Instead of just storing solutions, I focus on:
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0209-minimum-size-subarray-sum) |
+| [0239-sliding-window-maximum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0239-sliding-window-maximum) |
 | [0713-subarray-product-less-than-k](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0713-subarray-product-less-than-k) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Memoization
@@ -330,4 +332,20 @@ Instead of just storing solutions, I focus on:
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0020-valid-parentheses) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
