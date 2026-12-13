@@ -219,6 +219,7 @@ Instead of just storing solutions, I focus on:
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
+| [0074-search-a-2d-matrix](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0074-search-a-2d-matrix) |
 | [0136-single-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0136-single-number) |
 | [0200-number-of-islands](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0209-minimum-size-subarray-sum) |
@@ -322,6 +323,7 @@ Instead of just storing solutions, I focus on:
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0209-minimum-size-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0713-subarray-product-less-than-k) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -368,6 +370,7 @@ Instead of just storing solutions, I focus on:
 ## Matrix
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1091-shortest-path-in-binary-matrix) |
