@@ -187,6 +187,7 @@ Instead of just storing solutions, I focus on:
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0070-climbing-stairs) |
 | [0326-power-of-three](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0877-stone-game) |
@@ -242,6 +243,7 @@ Instead of just storing solutions, I focus on:
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0907-sum-of-subarray-minimums) |
@@ -310,6 +312,7 @@ Instead of just storing solutions, I focus on:
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
