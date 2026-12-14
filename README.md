@@ -227,6 +227,7 @@ Instead of just storing solutions, I focus on:
 | [0209-minimum-size-subarray-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0239-sliding-window-maximum) |
+| [0322-coin-change](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0322-coin-change) |
 | [0560-subarray-sum-equals-k](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0739-daily-temperatures) |
@@ -246,6 +247,7 @@ Instead of just storing solutions, I focus on:
 | [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0907-sum-of-subarray-minimums) |
@@ -366,6 +368,7 @@ Instead of just storing solutions, I focus on:
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0200-number-of-islands) |
+| [0322-coin-change](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0322-coin-change) |
 | [0994-rotting-oranges](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Union-Find
@@ -379,4 +382,12 @@ Instead of just storing solutions, I focus on:
 | [0200-number-of-islands](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1091-shortest-path-in-binary-matrix) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
