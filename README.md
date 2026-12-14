@@ -228,6 +228,7 @@ Instead of just storing solutions, I focus on:
 | [0238-product-of-array-except-self](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0239-sliding-window-maximum) |
 | [0322-coin-change](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0739-daily-temperatures) |
@@ -249,6 +250,7 @@ Instead of just storing solutions, I focus on:
 | [0198-house-robber](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0509-fibonacci-number) |
+| [0518-coin-change-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0518-coin-change-ii) |
 | [0877-stone-game](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0907-sum-of-subarray-minimums) |
 | [1140-stone-game-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1140-stone-game-ii) |
@@ -386,8 +388,10 @@ Instead of just storing solutions, I focus on:
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
