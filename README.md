@@ -222,6 +222,7 @@ Instead of just storing solutions, I focus on:
 | [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
 | [0074-search-a-2d-matrix](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0074-search-a-2d-matrix) |
 | [0136-single-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0136-single-number) |
+| [0198-house-robber](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0238-product-of-array-except-self) |
@@ -244,6 +245,7 @@ Instead of just storing solutions, I focus on:
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0070-climbing-stairs) |
+| [0198-house-robber](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0907-sum-of-subarray-minimums) |
