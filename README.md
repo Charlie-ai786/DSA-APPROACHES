@@ -236,6 +236,7 @@ Instead of just storing solutions, I focus on:
 | [0739-daily-temperatures](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0739-daily-temperatures) |
 | [0877-stone-game](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0907-sum-of-subarray-minimums) |
+| [0931-minimum-falling-path-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1140-stone-game-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1140-stone-game-ii) |
@@ -257,6 +258,7 @@ Instead of just storing solutions, I focus on:
 | [0518-coin-change-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0518-coin-change-ii) |
 | [0877-stone-game](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0907-sum-of-subarray-minimums) |
+| [0931-minimum-falling-path-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0931-minimum-falling-path-sum) |
 | [1140-stone-game-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1406-stone-game-iii) |
 ## Game Theory
@@ -387,6 +389,7 @@ Instead of just storing solutions, I focus on:
 | [0064-minimum-path-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0200-number-of-islands) |
+| [0931-minimum-falling-path-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Knapsack Problem
