@@ -256,6 +256,7 @@ Instead of just storing solutions, I focus on:
 | [0322-coin-change](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0518-coin-change-ii) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0907-sum-of-subarray-minimums) |
 | [0931-minimum-falling-path-sum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0931-minimum-falling-path-sum) |
@@ -360,6 +361,7 @@ Instead of just storing solutions, I focus on:
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0239-sliding-window-maximum) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -372,11 +374,13 @@ Instead of just storing solutions, I focus on:
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0200-number-of-islands) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0322-coin-change) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Union-Find
@@ -402,4 +406,12 @@ Instead of just storing solutions, I focus on:
 | ------- |
 | [0322-coin-change](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0518-coin-change-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0787-cheapest-flights-within-k-stops) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Charlie-ai786/DSA-APPROACHES/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
